@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Study Flow AI</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_tasks">My Tasks</string>
+    <string name="nav_planner">AI Planner</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_profile">Profile</string>
+    <string name="ai_assistant_fab_desc">Open AI Study Assistant</string>
+    <string name="firebase_ai_notice">Sample AI Preview — Live Gemini generation requires Firebase AI Logic.</string>
+    <string name="firebase_sync_notice">Local Device Storage — Cloud account sync requires Firebase.</string>
+    <string name="notification_channel_reminders">Study Reminders</string>
+    <string name="notification_channel_reminders_desc">Scheduled study sessions, deadlines, exam alerts, and daily study reminders</string>
+</resources>

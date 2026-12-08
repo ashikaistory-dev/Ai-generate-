@@ -1,0 +1,6 @@
+{
+  "name": "Study Flow AI",
+  "description": "AI-powered study management app with smart dashboard, Gemini study plan generator, task manager, interactive timetable, Pomodoro timer, local reminders, progress analytics, and AI study assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
